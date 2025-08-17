@@ -1,2 +1,1 @@
-Just some practice competitive programming questions
-
+This repository contains my hands-on problem-solving practice in Java for competitive programming, including arrays, strings, recursion, DP, and graphs.
